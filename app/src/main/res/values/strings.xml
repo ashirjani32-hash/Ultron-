@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Ultron AI</string>
+    <string name="nav_core">CORE</string>
+    <string name="nav_matrix">MATRIX</string>
+    <string name="nav_vision">VISION</string>
+    <string name="nav_cerebro">CEREBRO</string>
+    <string name="nav_link">LINK</string>
+    <string name="auth_title">ULTRON AI</string>
+    <string name="auth_subtitle">TACTICAL NEURAL COMMAND SYSTEM</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_security_note">Zero-trust session encrypted via Firebase Auth &amp; App Check.</string>
+    <string name="cd_ultron_hud">Ultron Core HUD Visualizer</string>
+    <string name="cd_voice_command">Voice Command</string>
+    <string name="cd_send_command">Send Command</string>
+    <string name="cd_sign_out">Sign Out</string>
+    <string name="clear_logs_title">Purge Command Transcript?</string>
+    <string name="clear_logs_body">All logged commands and Ultron responses in cloud storage will be permanently deleted.</string>
+    <string name="confirm_purge">Purge Logs</string>
+    <string name="cancel">Cancel</string>
+    <string name="continuous_mic_active_title">HANDS-FREE MIC LOCKED ON</string>
+    <string name="continuous_mic_hint">Stays active in background &amp; lock screen. Speak anytime (e.g. \"stop\" or \"ruko\") while Ultron speaks to interrupt.</string>
+    <string name="btn_interrupt_speech">INTERRUPT</string>
+    <string name="btn_stop_mic">TURN OFF MIC</string>
+    <string name="accessibility_service_label">Ultron AI Mobile Control</string>
+    <string name="accessibility_service_description">Allows Ultron AI to execute your spoken and typed device commands across Android—including Home, Back, Recents, Notifications, Screen Lock, Screenshots, Scrolling, Tapping, Typing, and reading visible screen context when activated.</string>
+</resources>

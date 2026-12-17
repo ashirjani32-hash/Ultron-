@@ -1,0 +1,6 @@
+{
+  "name": "Ultron AI",
+  "description": "Tactical AI command HUD, workspace matrix, omni-vision, knowledge graph, and encrypted desktop link powered by Firebase & Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
